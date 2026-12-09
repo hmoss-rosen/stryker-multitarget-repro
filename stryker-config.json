@@ -1,0 +1,8 @@
+{
+  "stryker-config": {
+    "solution": "StrykerMultiTargetRepro.slnx",
+    "test-case-filter": "TestCategory=Unit",
+    "coverage-analysis": "off",
+    "reporters": ["progress", "html"]
+  }
+}
